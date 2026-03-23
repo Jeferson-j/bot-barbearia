@@ -76,7 +76,7 @@ Escolha uma opção:
 
   // 🔑 Pareamento
   if (!sock.authState.creds.registered) {
-    const numero = "5521984937539";
+    const numero = "559999999999";
 
     setTimeout(async () => {
       const code = await sock.requestPairingCode(numero);
